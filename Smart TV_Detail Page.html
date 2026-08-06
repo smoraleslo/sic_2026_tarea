@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 Neo Q.Vita (75inch) | Innovative AI Home Screen</title>
+    <style>
+        /* Nanum Gothic Font Import */
+        @import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap');
+
+        /* Basic Style Reset */
+        body { font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif; margin: 0; padding: 0; background-color: #fff; color: #333; }
+        a { text-decoration: none; color: inherit; }
+        .container { width: 1200px; margin: 0 auto; padding: 0 0; } 
+
+        /* I. Header and Navigation Styles */
+        header { 
+            background-color: #fff; 
+            border-bottom: 1px solid #ddd; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000; 
+        }
+        
+        .top-utility-nav {
+            display: flex;
+            justify-content: flex-end;
+            font-size: 13px;
+            color: #666;
+            padding: 10px 0;
+            gap: 15px;
+        }
+        .top-utility-nav a:hover { color: #000; }
+
+        /* Main Header Flex Style */
+        .main-header-flex { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            height: 60px; 
+        }
+
+        .logo { width: 10%; } 
+
+        .cta-area { 
+            display: flex; 
+            align-items: center; 
+            gap: 20px; 
+        }
+        
+        .search-box {
+            position: relative;
+            background-color: #f5f5f5; 
+            border-radius: 20px;
+            padding: 8px 15px;
+            width: 120px; 
+            display: flex;
+            align-items: center;
+        }
+        
+        .search-box input {
+            border: none;
+            background: none;
+            width: 100%;
+            font-size: 14px;
+            outline: none;
+            color: #333;
+            margin-left: 5px;
+        }
+        
+        .search-box .search-icon {
+            font-size: 16px;
+            color: #888;
+        }
+        
+        .cta-icons button {
+            border: none;
+            background: none;
+            padding: 0; 
+            cursor: pointer;
+            font-size: 20px; 
+            color: #333; 
+            line-height: 1; 
+            display: inline-block;
+        }
+        
+        .cta-icons {
+            display: flex;
+            gap: 15px;
+            cursor: pointer;
+        }
+        .cta-icons a { color: #333; } 
+
+
+        /* Main Navigation Style */
+        .main-nav { 
+             flex-grow: 1; 
+             margin: 0 60px 0 20px; 
+        }
+        .main-nav ul { 
+            list-style: none; 
+            padding: 0; 
+            margin: 0; 
+            display: flex; 
+            gap: 15px; 
+            justify-content: flex-start; 
+        }
+        .main-nav ul li a { 
+            font-size: 13px;
+            font-weight: 500; 
+            color: #333;
+            padding: 0;
+            white-space: nowrap;
+        }
+        .main-nav ul li a:hover { color: #007bff; }
+
+
+        /* II. Product Information and Purchase Options */
+        .product-hero { 
+            background-color: #fff; 
+            display: flex; 
+            padding: 50px 0 20px 0; 
+            gap: 40px; 
+            align-items: flex-start; 
+        }
+        
+        .product-image-area { 
+            flex: 1.8;
+            text-align: center; 
+        } 
+        
+        .purchase-options { 
+            flex: none; 
+            width: 50%;
+            max-width: 500px;
+            padding: 15px 20px; 
+            background-color: #fff; 
+            border-radius: 8px; 
+            border: 1px solid #eee; 
+        }
+        
+        .product-image-area img { max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        
+        .product-name h1 { 
+            font-size: 28px; 
+            margin-top: 0; 
+            margin-bottom: 5px; 
+        }
+        .product-name p { 
+            color: #666; 
+            margin-bottom: 10px; 
+            font-size: 15px !important; 
+        }
+        
+        .product-name p:first-child { 
+            color: #007bff !important; 
+            font-weight: 700; 
+        }
+
+
+        .option-group { margin-bottom: 15px; } 
+        .option-group label { 
+            display: block; 
+            font-weight: bold; 
+            margin-bottom: 8px; 
+            font-size: 16px; 
+            color: #333; 
+        }
+        .option-group select { 
+            width: 100%; 
+            padding: 10px; 
+            font-size: 16px; 
+            border: 1px solid #ccc; 
+            border-radius: 6px; 
+            appearance: none; 
+            background-color: #f8f8f8; 
+        }
+        
+        .price-info { 
+            font-size: 24px; 
+            font-weight: bold; 
+            color: #003366; 
+            margin: 20px 0; 
+        }
+
+        .price-info p {
+            margin: 5px 0 !important; 
+        }
+        .price-info p:nth-child(1) {
+            font-size: 20px !important; 
+        }
+        .price-info p:nth-child(2) {
+            font-size: 16px !important; 
+            color: #d90000;
+        }
+        .price-info p:nth-child(3) {
+            font-size: 14px !important; 
+            color: #555;
+        }
+        
+        /* CTA Button Styles */
+        .cta-buttons {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 20px 0;
+            padding: 10px 0; 
+            border-top: none;
+            gap: 10px; 
+        }
+
+        .cta-buttons button { 
+            width: 50%; 
+            padding: 12px 10px; 
+            font-size: 16px; 
+            cursor: pointer;
+            border: none;
+            box-sizing: border-box;
+            font-weight: bold;
+            display: flex; 
+            align-items: center;
+            justify-content: center;
+            border-radius: 25px; 
+            
+        }
+
+        .cta-buttons .cart { 
+            width: 50%;
+            background-color: #eee; 
+            color: #333; 
+        }
+        .cta-buttons .cart span {
+            margin-right: 5px;
+            font-size: 18px; 
+            line-height: 1;
+        }
+
+        
+        .cta-buttons .buy-now { 
+            width: 50%;
+            background-color: #007bff; 
+            color: white; 
+            margin-right: 0; 
+        }
+
+
+        .delivery-info { 
+            margin-top: 15px; 
+            font-size: 16px; 
+            padding: 8px 0; 
+            border-top: 1px solid #ddd;
+        }
+        .delivery-item {
+            font-size: 16px; 
+            font-weight: normal; 
+            width: 100%; 
+            margin-bottom: 6px; 
+        }
+        .delivery-item:nth-child(3) {
+            margin-top: 5px; 
+            font-size: 16px; 
+        }
+        .delivery-item span {
+            color: #007bff; 
+            margin-right: 8px; 
+            font-size: 18px; 
+        }
+        .delivery-item:nth-child(3) span {
+            color: #007bff; 
+        }
+
+
+        /* III. Detail Page Styles */
+        .detail-section { padding: 80px 0; text-align: center; }
+        .detail-section h2 { 
+            font-size: 36px; 
+            margin-bottom: 80px; 
+            color: #007bff; 
+        }
+        .feature-box { display: flex; align-items: center; margin-bottom: 60px; text-align: left; }
+        .feature-box:nth-child(even) { flex-direction: row-reverse; } 
+        .feature-box .text-content { flex: 1; padding: 0 40px; }
+        .feature-box .image-mockup { flex: 1; text-align: center; }
+        .feature-box .image-mockup img { max-width: 100%; height: auto; border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+        .feature-box h3 { font-size: 28px; color: #333; margin-top: 0; }
+        .feature-box p { font-size: 18px; line-height: 1.6; color: #555; }
+
+        /* V. Specification Table Styles */
+        .spec-table {
+            width: 100%;
+            max-width: 1000px; 
+            margin: 0 auto;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        .spec-table th, .spec-table td {
+            padding: 15px;
+            border: 1px solid #eee;
+            vertical-align: top;
+        }
+        .spec-table thead th {
+            background-color: #003366; 
+            color: white;
+            font-size: 16px;
+            text-align: center;
+        }
+        .spec-table tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .spec-table tbody td:first-child {
+            font-weight: bold;
+            color: #003366; 
+            width: 15%; 
+            text-align: center;
+            vertical-align: middle;
+        }
+        .spec-table tbody td:last-child {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.4;
+        }
+
+        /* Shipping Policy Style */
+        .shipping-policy h4 {
+            font-size: 18px;
+            color: #007bff;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .shipping-policy h4 + p { 
+             margin-top: 15px; 
+        }
+        .shipping-policy h4:not(:first-child) {
+            margin-top: 40px !important; 
+        }
+        
+        .shipping-policy p, .shipping-policy ul {
+            font-size: 15px;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .shipping-policy ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+        /* VI. Footer Style */
+        footer { 
+            width: 1200px; 
+            margin: 0 auto; 
+            background-color: transparent; 
+            color: #666; 
+            padding: 20px 0; 
+            padding-left: 20px; 
+            text-align: left; 
+            font-size: 13px; 
+        }
+
+        .footer-copy {
+            font-size: 13px;
+            color: #888;
+            margin: 0; 
+        }
+
+        .footer-divider {
+            border: none;
+            border-top: 1px solid #ddd;
+            margin: 0 0 25px 0;
+            width: 100%;
+        }
+
+        .footer-bottom-menu {
+            display: flex;
+            justify-content: left;
+            flex-wrap: wrap;
+            gap: 50px; 
+            padding-left:0; 
+        }
+
+        .footer-bottom-menu a {
+            font-size: 13px; 
+            color: #777;
+            text-decoration: none;
+            white-space: nowrap; 
+        }
+
+        .footer-bottom-menu a:hover {
+            color: #000;
+        }
+
+        /* --- Swatches styling --- */
+        .color-swatch-container {
+            display: flex;
+            gap: 12px;
+            margin-top: 8px;
+        }
+        .color-swatch {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            border: 2px solid #fff;
+            box-shadow: 0 0 0 1px #ddd;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .color-swatch:hover {
+            transform: scale(1.1);
+        }
+        .color-swatch.active {
+            box-shadow: 0 0 0 2px #007bff;
+            transform: scale(1.05);
+        }
+
+        /* --- Main image transition --- */
+        .product-image-area img {
+            transition: filter 0.5s ease, transform 0.3s ease;
+        }
+        .product-image-area img:hover {
+            transform: scale(1.02);
+        }
+        .silver-filter {
+            filter: contrast(0.95) brightness(1.05) saturate(0.3) sepia(0.05);
+        }
+
+        /* --- Toast Notification Styling --- */
+        #toast {
+            visibility: hidden;
+            min-width: 320px;
+            background-color: rgba(20, 20, 20, 0.95);
+            color: #fff;
+            text-align: left;
+            border-radius: 8px;
+            padding: 16px;
+            position: fixed;
+            z-index: 2000;
+            right: 30px;
+            bottom: 30px;
+            font-size: 14px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.3s, transform 0.3s, bottom 0.3s, visibility 0.3s;
+            border-left: 4px solid #007bff;
+        }
+        #toast.show {
+            visibility: visible;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Feature Box Hover --- */
+        .feature-box {
+            transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+            border-radius: 12px;
+            padding: 15px;
+        }
+        .feature-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+            background-color: rgba(248, 249, 250, 0.6);
+        }
+        .feature-box img {
+            transition: transform 0.4s ease;
+        }
+        .feature-box:hover img {
+            transform: scale(1.03);
+        }
+
+        /* --- CTA Buttons Hover & Focus --- */
+        .cta-buttons button {
+            transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+        }
+        .cta-buttons button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .cta-buttons button:active {
+            transform: translateY(0);
+        }
+
+        /* --- Thumbnail Gallery --- */
+        .thumbnail-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .thumb-img {
+            width: 60px;
+            height: 40px;
+            object-fit: cover;
+            border-radius: 4px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: border-color 0.2s, transform 0.2s;
+        }
+        .thumb-img:hover {
+            transform: translateY(-2px);
+        }
+        .thumb-img.active {
+            border-color: #007bff;
+        }
+
+        /* --- Related Products Category Filter --- */
+        .filter-btn-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .filter-btn {
+            background-color: #f5f5f5;
+            color: #333;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.25s, color 0.25s, transform 0.15s;
+        }
+        .filter-btn:hover {
+            background-color: #e5e5e5;
+            transform: translateY(-1px);
+        }
+        .filter-btn.active {
+            background-color: #007bff;
+            color: #fff;
+        }
+        .related-card {
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+        .related-card.hidden {
+            display: none !important;
+            opacity: 0;
+            transform: scale(0.95);
+        }
+
+        /* --- Accordion FAQ Section --- */
+        .faq-section {
+            padding: 60px 0;
+            background-color: #fdfdfd;
+            border-top: 1px solid #f0f0f0;
+        }
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: left;
+            padding: 0 20px;
+        }
+        .faq-accordion {
+            border-bottom: 1px solid #eaeaea;
+            padding: 15px 0;
+        }
+        .faq-question {
+            font-size: 18px;
+            font-weight: 700;
+            color: #003366;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+        }
+        .faq-question::after {
+            content: '＋';
+            font-size: 20px;
+            color: #007bff;
+            transition: transform 0.3s;
+        }
+        .faq-accordion.open .faq-question::after {
+            content: '－';
+            transform: rotate(180deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+            font-size: 15px;
+            color: #555;
+            line-height: 1.6;
+        }
+        .faq-accordion.open .faq-answer {
+            max-height: 200px;
+            padding-top: 12px;
+        }
+
+    </style>
+
+
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="top-utility-nav">
+                <a href="#">Support</a>
+                <a href="#">For Business</a>
+            </div>
+
+            <div class="main-header-flex"> 
+                <div class="logo">
+                    <h1 style="font-size: 24px; font-weight: 800; color: #000; margin: 0; line-height: 1;">SAMSUNG</h1>
+                </div>
+
+                <nav class="main-nav">
+                        <ul>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Mobile</a></li>
+                        <li><a href="#">TV & AV</a></li>
+                        <li><a href="#">Appliances</a></li>
+                        <li><a href="#">Computers & Monitors</a></li>
+                        <li><a href="#">Wearables</a></li>
+                        <li><a href="#">Audio</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+
+                </nav>
+
+                <div class="cta-area">
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" placeholder="Search">
+                    </div>
+                    <div class="cta-icons">
+                        <button aria-label="Cart">🛒</button>
+                        <button aria-label="My Page">👤</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <section class="product-hero container">
+        <div class="product-image-area">
+            <div class="main-image-container" style="position: relative; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                <img id="main-product-image" src="Smart TV_Detail_Main.png" alt="Innovative AI Smart TV Main Image">
+            </div>
+            <div class="thumbnail-gallery">
+                <img class="thumb-img active" src="Smart TV_Detail_Main.png" data-target="Smart TV_Detail_Main.png" alt="Main View">
+                <img class="thumb-img" src="Smart TV_Detail_MiniNewsroom.png" data-target="Smart TV_Detail_MiniNewsroom.png" alt="Mini Newsroom">
+                <img class="thumb-img" src="Smart TV_Detail_FoodCurator.png" data-target="Smart TV_Detail_FoodCurator.png" alt="Food Curator">
+                <img class="thumb-img" src="Smart TV_Detail_MoodCurator.png" data-target="Smart TV_Detail_MoodCurator.png" alt="Mood Curator">
+                <img class="thumb-img" src="Smart TV_Detail_MessageBoard.png" data-target="Smart TV_Detail_MessageBoard.png" alt="Message Board">
+            </div>
+        </div>
+        <div class="purchase-options">
+            <div class="product-name"><br>
+                <h1>75" Neo Q.Vita QV75A (2025)</h1>
+                <p style="color: #999;">QV75AI2025</p><br>
+            </div>
+            
+            <div class="option-group">
+                <label for="size-select">Select a size</label>
+                <select id="size-select">
+                    <option value="65">65inch ($2,380)</option>
+                    <option value="75" selected>75inch ($3,270)</option>
+                    <option value="85">85inch ($4,420)</option>
+                </select>
+            </div>
+            
+            <div class="option-group">
+                <label>Color: <span id="color-name-display" style="font-weight: 500; color: #555;">Midnight Black</span></label>
+                <div class="color-swatch-container">
+                    <div class="color-swatch active" data-color="black" data-name="Midnight Black" style="background-color: #1a1a1a;" title="Midnight Black"></div>
+                    <div class="color-swatch" data-color="silver" data-name="Platinum Silver" style="background-color: #e2e8f0;" title="Platinum Silver"></div>
+                </div>
+            </div>
+
+            <div class="price-info">
+                <p>
+                    Total $3,053
+                </p>
+                
+                <p>
+                    With Samsung Card $2,887
+                </p>
+                
+                <p>
+                    Samsung Card 36-month installment $80/month
+                </p>
+            </div>
+            <div class="cta-buttons">
+            <button class="cart"><span></span> Add to cart</button>
+            <button class="buy-now">Buy now</button>
+            </div>
+
+            <div class="delivery-info"><br>
+                <div class="delivery-item"><span>🚚</span> Free delivery & installation</div>
+                <div class="delivery-item"><span>💳</span> Up to 12-month interest-free installments</div>
+                <div class="delivery-item"><span>🎁</span> [Limited Offer] Free premium Dolby soundbar</div> 
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <div class="detail-section container">
+            <hr style="border: 0; border-top: 1px solid #eee; margin: 0 auto 50px auto; width: 80%;"> 
+
+         <h2>Designed Your Perfect Day, Q.vita</h2>
+
+<section class="feature-box">
+    <div class="text-content">
+        <span style="color: #007bff; font-weight: 700; font-size: 20px;">Q.Vita Morning</span>
+        <h3>Mini Newsroom<br>Your smart start to the day</h3>
+        <p>Begin your morning with a 30-second briefing of your schedule.<br>
+        Stay informed and start the day with clarity.</p>
+    </div>
+    <div class="image-mockup">
+        <img src="Smart TV_Detail_MiniNewsroom.png" alt="Q.Vita Daily News Feature">
+    </div>
+</section>
+
+<section class="feature-box">
+    <div class="text-content">
+        <span style="color: #007bff; font-weight: 700; font-size: 20px;">Q.Vita Chef</span>
+        <h3>Food Curator<br>Recipes inspired by what you already have</h3>
+        <p>Powered by real-time ingredient scanning,<br> Q.Vita Chef suggests tailored recipes and step-by-step guides.<br>
+        Make cooking simpler—and more enjoyable.</p>
+    </div>
+    <div class="image-mockup">
+        <img src="Smart TV_Detail_FoodCurator.png" alt="Food Curator Feature">
+    </div>
+</section>
+
+<section class="feature-box">
+    <div class="text-content">
+        <span style="color: #007bff; font-weight: 700; font-size: 20px;">Q.Vita Harmony</span>
+        <h3>Mood Curator<br>A calming space designed for you</h3>
+        <p>Q.Vita reads your mood and offers calming, personalized content.<br>
+        Create a moment of rest that’s uniquely yours.</p>
+    </div>
+    <div class="image-mockup">
+        <img src="Smart TV_Detail_MoodCurator.png" alt="Mood Curator Feature">
+    </div>
+</section>
+
+<section class="feature-box">
+    <div class="text-content">
+        <span style="color: #007bff; font-weight: 700; font-size: 20px;">Q.Vita Family</span>
+        <h3>Message Board<br>A simple way to stay connected</h3>
+        <p>Share warm messages with family through a message board.<br>
+        Simple, immediate, and always within reach.</p>
+    </div>
+    <div class="image-mockup">
+        <img src="Smart TV_Detail_MessageBoard.png" alt="Message Board Feature">
+    </div>
+</section>
+
+        </div>
+        
+        <section class="container" style="text-align: center; padding: 50px 0;">
+            
+            <h3 style="color: #003366; margin-bottom: 40px; font-size: 28px; font-weight: 800;">🗝️ 75" Neo Q.Vita QV75A — Detailed Specifications</h3>
+            
+            <table class="spec-table">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Model</th>
+                        <th>Features</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                <td>Display</td>
+    <td>75" Neo QLED (4K UHD)</td>
+    <td>Quantum Mini LED technology delivers exceptional contrast and vivid, lifelike colors.</td>
+</tr>
+                    <tr>
+                <td>Processor</td>
+    <td>NQ4 AI Gen2 Processor</td>
+    <td>AI processing enhances picture and sound with 4K upscaling.</td>
+</tr>
+<tr>
+    <td>HDR</td>
+    <td>Neo Quantum HDR+</td>
+    <td>Optimizes brightness and contrast for each scene to deliver greater detail and realism.</td>
+</tr>
+<tr>
+    <td>Audio</td>
+    <td>4.2.2ch / Dolby Atmos</td>
+    <td>OTS (Object Tracking Sound) Pro delivers immersive, motion-tracking sound.</td>
+</tr>
+<tr>
+    <td>Connectivity</td>
+    <td>Wi-Fi 5, HDMI 2.1</td>
+    <td>HDMI 2.1 and 144Hz VRR for smoother, low-latency gameplay.</td>
+</tr>
+<tr>
+    <td>Gaming</td>
+    <td>FreeSync, ALLM, Game Bar</td>
+    <td>Smooth visuals and ultra-low input lag for enhanced gameplay.</td>
+</tr>
+<tr>
+    <td>Design</td>
+    <td>Infinity Edge Design (4mm bezel)</td>
+    <td>An ultra-slim premium bezel that enhances screen immersion.</td>
+</tr>
+<tr>
+    <td>OS</td>
+    <td>Tizen OS</td>
+    <td>A fast, intuitive platform with AI-powered features.</td>
+</tr>
+                </tbody>
+            </table>
+            
+        </section>
+    </main>
+    
+    <section class="container" style="padding: 40px 0; background-color: #fff; text-align: center;">
+        <h3 style="color: #003366; margin-bottom: 40px; font-size: 28px; font-weight: 800;">💰 Payment & Promotions</h3>
+        
+        <div style="max-width: 800px; margin: 0 auto; padding: 20px; border: 1px solid #f0f0f0; border-radius: 8px; text-align: left; background-color: #fff;">
+            
+            <h4 style="font-size: 18px; color: #003366; margin-top: 0; margin-bottom: 15px; border-bottom: 2px solid #eee; padding-bottom: 5px;">💰 Card Discount</h4>
+            
+            <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #333;">
+                <li style="margin-bottom: 8px;">Applies to final payment amounts of $340 or more</li>
+                <li style="margin-bottom: 8px;">Calculated based on the final payable amount after coupons and points</li>
+                <li style="margin-bottom: 8px;">Cannot be combined with other partner card benefits (e.g., Samsung Mobile Plus Card)</li>
+                <li style="margin-bottom: 8px;">Corporate, debit, prepaid, and gift cards are not eligible</li>
+                <li style="margin-bottom: 8px;">Discount limit restoration may take time after a cancellation is processed</li>
+            </ul>
+            
+            <h4 style="font-size: 18px; color: #003366; margin-top: 25px; margin-bottom: 15px; border-bottom: 2px solid #eee; padding-bottom: 5px;">🎁 Additional Benefits</h4>
+            
+            <ul style="list-style-type: none; padding: 0; font-size: 15px; color: #555;">
+                <li style="margin-bottom: 10px;">• 12/24-month interest-free installments for eligible cardholders</li>
+                <li style="margin-bottom: 10px;">• Earn up to 100,000 reward points</li>
+                <li style="margin-bottom: 10px; color: #d90000;">• [Limited Offer] Complimentary premium Dolby soundbar</li>
+            </ul>
+        </div>
+    </section>
+
+    
+    <section class="container" style="padding: 40px 0; background-color: #fff; text-align: center;">
+        <h3 style="font-size: 28px; color: #003366; margin-bottom: 20px; font-weight: 800;">🚨 Before You Buy</h3>
+        
+        <div style="max-width: 800px; margin: 0 auto; padding: 20px; border: 1px solid #f0f0f0; border-radius: 8px; background-color: #fff; text-align: left;">
+            <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #666;">
+                <li style="margin-bottom: 8px;">Final price may vary by options and will be confirmed at checkout</li>
+                <li style="margin-bottom: 8px;">Installation fees for wall-mount or stand setups may apply based on your environment</li>
+                <li style="margin-bottom: 8px;">Card benefits and installment plans may change according to issuer policies</li>
+                <li style="margin-bottom: 8px;">Promotional gifts are limited and may end without notice once stock runs out</li>
+                <li style="margin-bottom: 8px;">Specifications are based on optimal conditions and may differ in actual use</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="container" style="padding: 40px 0; background-color: #fff; text-align: center;">
+        <h3 style="font-size: 28px; color: #003366; margin-bottom: 20px; font-weight: 800;">🚚 Shipping Policy</h3>
+        
+        <div class="shipping-policy" style="max-width: 800px; margin: 0 auto; padding: 20px; border: 1px solid #f0f0f0; border-radius: 8px; background-color: #fff; text-align: left;">
+            
+            <h4>1. Shipping Coverage & Fees</h4>
+            <p>All products include free standard delivery.</p>
+            <ul>
+                <li>Delivery to remote or island regions may be limited or may require an additional fee.</li>
+                <li>For installation-required products, additional installation costs may apply depending on your home environment.</li>
+            </ul>
+
+            <h4>2. Delivery Time</h4>
+            <p>Most orders arrive within 3 business days after payment.</p>
+            <ul>
+                <li>Remote or island regions may require additional time.</li>
+                <li>Delivery may be delayed or canceled if stock or contact cannot be confirmed.</li>
+                </ul>
+
+            <h4>3. Delivery Method & Installation Notes</h4>
+            <p>A delivery notification SMS is sent on the morning of delivery, and the technician will contact you before arrival.<br>
+Premium products require direct handover to the customer; unattended or proxy delivery is not available.</p>
+            <p>[Installation Required]</p>
+            <ul>
+                <li>Installation is mandatory for the following products:<br>
+TVs 138cm and above, washing machines 7kg and above, dryers, AirDresser units, and related appliances.</li>
+                <li>If installation cannot be completed due to customer circumstances, delivery may be rescheduled or returned.</li>
+                <li>Some products may be delivered by courier depending on the delivery method and policy.</li>
+            </ul>
+
+            <h4>4. Delivery for AI All-in-One 2.0 Plan</h4>
+            <p>Products under the AI All-in-One 2.0 plan require on-site delivery and installation. For PCs and tablets, delivery is required even after in-store activation, and acceptance is confirmed once the technician completes installation.</p>
+            
+            <h4>5. Delivery Tracking</h4>
+            <p>You can track your delivery status through My Samsung → Orders & Delivery → Order Details.</p>
+
+        </div>
+    </section>
+
+    <section class="container" style="padding: 60px 0; background-color: #fff; text-align: center;">
+        <h3 style="font-size: 28px; color: #003366; margin-bottom: 40px; font-weight: 800;">🌟 Products You May Also Like</h3>
+        
+        <div class="filter-btn-container">
+            <button class="filter-btn active" data-filter="all">Show All</button>
+            <button class="filter-btn" data-filter="premium">Premium QLED/OLED</button>
+            <button class="filter-btn" data-filter="lifestyle">Lifestyle Design</button>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; gap: 15px;">
+            
+            <div class="related-card" data-category="premium" style="flex: 1; min-width: 0; background-color: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                <h4 style="font-size: 18px; color: #007bff; margin: 10px 0 5px;">QLED 8K (85")</h4>
+                <p style="font-size: 14px; color: #555; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Ultra-High Resolution</p>
+                <p style="font-size: 16px; color: #d90000; font-weight: 700; margin-bottom: 15px; white-space: nowrap;">$5,400</p>
+                <button style="width: 100%; padding: 8px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">Learn more</button>
+            </div>
+            
+            <div class="related-card" data-category="premium" style="flex: 1; min-width: 0; background-color: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                <h4 style="font-size: 18px; color: #007bff; margin: 10px 0 5px;">S95B OLED (77")</h4>
+                <p style="font-size: 14px; color: #555; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Perfect Black Expression</p>
+                <p style="font-size: 16px; color: #d90000; font-weight: 700; margin-bottom: 15px; white-space: nowrap;">$3,340</p>
+                <button style="width: 100%; padding: 8px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">Learn more</button>
+            </div>
+            
+            <div class="related-card" data-category="lifestyle" style="flex: 1; min-width: 0; background-color: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                <h4 style="font-size: 18px; color: #007bff; margin: 10px 0 5px;">The Frame (65")</h4>
+                <p style="font-size: 14px; color: #555; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Art-Inspired Design</p>
+                <p style="font-size: 16px; color: #d90000; font-weight: 700; margin-bottom: 15px; white-space: nowrap;">$1,760</p>
+                <button style="width: 100%; padding: 8px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">Learn more</button>
+            </div>
+
+            <div class="related-card" data-category="budget" style="flex: 1; min-width: 0; background-color: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                <h4 style="font-size: 18px; color: #007bff; margin: 10px 0 5px;">Crystal UHD (55")</h4>
+                <p style="font-size: 14px; color: #555; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">A Smart Entry Into 4K</p>
+                <p style="font-size: 16px; color: #d90000; font-weight: 700; margin-bottom: 15px; white-space: nowrap;">$730</p>
+                <button style="width: 100%; padding: 8px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">Learn more</button>
+            </div>
+            
+            <div class="related-card" data-category="lifestyle" style="flex: 1; min-width: 0; background-color: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                <h4 style="font-size: 18px; color: #007bff; margin: 10px 0 5px;">The Serif (55")</h4>
+                <p style="font-size: 14px; color: #555; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Furniture-Inspired Design</p>
+                <p style="font-size: 16px; color: #d90000; font-weight: 700; margin-bottom: 15px; white-space: nowrap;">$1,035</p>
+                <button style="width: 100%; padding: 8px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">Learn more</button>
+            </div>
+            
+        </div><br><br>
+    </section>
+
+    <!-- Interactive FAQ Section -->
+    <section class="faq-section">
+        <div class="faq-container container">
+            <h3 style="font-size: 28px; color: #003366; margin-bottom: 40px; font-weight: 800; text-align: center;">💡 Frequently Asked Questions (FAQ)</h3>
+            
+            <div class="faq-accordion">
+                <div class="faq-question">How does the AI Morning Briefing work?</div>
+                <div class="faq-answer">
+                    The Q.Vita Mini Newsroom synchronizes with your calendar, smart home hub, and weather feeds. Using the on-board NQ4 AI processor, it generates a custom 30-second briefing screen that loads automatically when you wake up, ensuring you start your morning fully organized.
+                </div>
+            </div>
+            
+            <div class="faq-accordion">
+                <div class="faq-question">Can the Food Curator scan other refrigerator brands?</div>
+                <div class="faq-answer">
+                    Yes! The Food Curator uses optical recognition technology and SmartThings integration. It can interface with any smart refrigerator that supports open-connectivity APIs, as well as accept manual scans through the SmartThings mobile app.
+                </div>
+            </div>
+            
+            <div class="faq-accordion">
+                <div class="faq-question">Is the shipping and installation really free?</div>
+                <div class="faq-answer">
+                    Yes, premium Samsung TVs include complimentary white-glove delivery, basic stand/wall-mount installation, and full operational checkout by a certified technician. Wall environment assessment and custom cabling brackets are also included in the promotion.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Copyright © 1995-2025 Samsung. All Rights Reserved.</p><br>
+      <hr class="footer-divider">
+
+        <div class="footer-bottom-menu">
+            <a href="#">Privacy</a>
+            <a href="#">Do Not Sell Or Share My Personal Information</a>
+            <a href="#">Consumer Health Data Privacy Statement</a>
+            <a href="#">Legal</a>
+            <a href="#">Accessibility Help</a>
+            <a href="#">Sitemap</a>
+        </div>
+
+    </div>
+</footer>
+
+<!-- Toast Container -->
+<div id="toast">🛒 <span id="toast-text">Product added to cart</span></div>
+
+<!-- Interactions Script -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Elements
+        const sizeSelect = document.getElementById('size-select');
+        const colorSwatches = document.querySelectorAll('.color-swatch');
+        const colorNameDisplay = document.getElementById('color-name-display');
+        const productImage = document.querySelector('.product-image-area img');
+        
+        const totalPriceEl = document.querySelector('.price-info p:nth-child(1)');
+        const cardPriceEl = document.querySelector('.price-info p:nth-child(2)');
+        const installmentEl = document.querySelector('.price-info p:nth-child(3)');
+        
+        const cartBtn = document.querySelector('.cta-buttons .cart');
+        const buyNowBtn = document.querySelector('.cta-buttons .buy-now');
+        const toast = document.getElementById('toast');
+        const toastText = document.getElementById('toast-text');
+
+        // State variables
+        let currentSize = '75';
+        let currentColor = 'black';
+        let currentColorName = 'Midnight Black';
+
+        // Pricing Configuration
+        const prices = {
+            '65': { base: 2380 },
+            '75': { base: 3270 },
+            '85': { base: 4420 }
+        };
+
+        // Formatter
+        const formatPrice = (num) => {
+            return '$' + num.toLocaleString();
+        };
+
+        // Function to update prices on selection change
+        function updatePricesAndVisuals() {
+            const basePrice = prices[currentSize].base;
+            
+            // Total price: Base * 0.933639 (Promo Discount)
+            const totalPrice = Math.round(basePrice * 0.933639);
+            // Samsung Card price: Total * 0.945627 (5.44% Card Discount)
+            const cardPrice = Math.round(totalPrice * 0.945627);
+            // 36-month installment: CardPrice / 36
+            const monthlyPayment = Math.round(cardPrice / 36);
+
+            // Update UI with smooth fade
+            fadeUpdate(totalPriceEl, `Total ${formatPrice(totalPrice)}`);
+            fadeUpdate(cardPriceEl, `With Samsung Card ${formatPrice(cardPrice)}`);
+            fadeUpdate(installmentEl, `Samsung Card 36-month installment ${formatPrice(monthlyPayment)}/month`);
+
+            // Update color display name
+            if (colorNameDisplay) {
+                colorNameDisplay.textContent = currentColorName;
+            }
+
+            // Update main product image visual state
+            if (productImage) {
+                if (currentColor === 'silver') {
+                    productImage.classList.add('silver-filter');
+                } else {
+                    productImage.classList.remove('silver-filter');
+                }
+            }
+        }
+
+        // Helper to animate text updates
+        function fadeUpdate(element, newText) {
+            element.style.transition = 'opacity 0.15s ease';
+            element.style.opacity = '0';
+            setTimeout(() => {
+                element.innerHTML = newText;
+                element.style.opacity = '1';
+            }, 150);
+        }
+
+        // Toast utility
+        let toastTimeout;
+        function showToast(message) {
+            toastText.textContent = message;
+            toast.classList.add('show');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        // Event Listeners
+        if (sizeSelect) {
+            sizeSelect.addEventListener('change', (e) => {
+                currentSize = e.target.value;
+                updatePricesAndVisuals();
+            });
+        }
+
+        colorSwatches.forEach(swatch => {
+            swatch.addEventListener('click', (e) => {
+                // Remove active class from all
+                colorSwatches.forEach(s => s.classList.remove('active'));
+                
+                // Add to clicked
+                swatch.classList.add('active');
+                
+                currentColor = swatch.getAttribute('data-color');
+                currentColorName = swatch.getAttribute('data-name');
+                
+                updatePricesAndVisuals();
+            });
+        });
+
+        if (cartBtn) {
+            cartBtn.addEventListener('click', () => {
+                showToast(`Added ${currentSize}" Neo Q.Vita (${currentColorName}) to your cart!`);
+            });
+        }
+
+        if (buyNowBtn) {
+            buyNowBtn.addEventListener('click', () => {
+                const basePrice = prices[currentSize].base;
+                const totalPrice = Math.round(basePrice * 0.933639);
+                const cardPrice = Math.round(totalPrice * 0.945627);
+                showToast(`Proceeding to buy ${currentSize}" Neo Q.Vita for ${formatPrice(cardPrice)}...`);
+            });
+        }
+        
+        // Initial setup
+        updatePricesAndVisuals();
+
+        // --- Thumbnail Gallery Click Handler ---
+        const mainProductImage = document.getElementById('main-product-image');
+        const thumbImages = document.querySelectorAll('.thumb-img');
+        
+        thumbImages.forEach(thumb => {
+            thumb.addEventListener('click', () => {
+                // Remove active from all thumbs
+                thumbImages.forEach(t => t.style.borderColor = 'transparent');
+                
+                // Add active state to selected thumb
+                thumb.style.borderColor = '#007bff';
+                
+                // Set image with fade animation
+                if (mainProductImage) {
+                    mainProductImage.style.opacity = '0';
+                    setTimeout(() => {
+                        mainProductImage.src = thumb.getAttribute('data-target');
+                        mainProductImage.style.opacity = '1';
+                    }, 150);
+                }
+            });
+        });
+
+        // --- Related Products Category Filter Handler ---
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const relatedCards = document.querySelectorAll('.related-card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Set active class
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                relatedCards.forEach(card => {
+                    card.style.opacity = '0';
+                    setTimeout(() => {
+                        const category = card.getAttribute('data-category');
+                        if (filterValue === 'all' || category === filterValue) {
+                            card.classList.remove('hidden');
+                            card.style.opacity = '1';
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    }, 150);
+                });
+            });
+        });
+
+        // --- Collapsible Accordion FAQ Handler ---
+        const faqAccordions = document.querySelectorAll('.faq-accordion');
+
+        faqAccordions.forEach(acc => {
+            const question = acc.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isOpen = acc.classList.contains('open');
+                
+                // Close all FAQ items
+                faqAccordions.forEach(item => item.classList.remove('open'));
+                
+                // If it wasn't open, open it
+                if (!isOpen) {
+                    acc.classList.add('open');
+                }
+            });
+        });
+    });
+</script>
+</body>
+</html>

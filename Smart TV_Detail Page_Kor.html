@@ -1,0 +1,1230 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 Neo Q.Vita (75inch) | 혁신적인 AI 홈 스크린</title>
+    <style>
+        /* Nanum Gothic 폰트 임포트 (깔끔한 고딕체) */
+        @import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap');
+
+        /* 기본 스타일 초기화 */
+        body { font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif; margin: 0; padding: 0; background-color: #fff; color: #333; }
+        a { text-decoration: none; color: inherit; }
+        .container { width: 1200px; margin: 0 auto; padding: 0 0; } 
+
+        /* I. 헤더 및 내비게이션 스타일 */
+        header { 
+            background-color: #fff; 
+            border-bottom: 1px solid #ddd; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000; 
+        }
+        
+        .top-utility-nav {
+            display: flex;
+            justify-content: flex-end;
+            font-size: 13px;
+            color: #666;
+            padding: 10px 0;
+            gap: 15px;
+        }
+        .top-utility-nav a:hover { color: #000; }
+
+        /* 메인 헤더 Flex 스타일 */
+        .main-header-flex { 
+            display: flex; 
+            justify-content: space-between; /* 양 끝 정렬 */
+            align-items: center; 
+            height: 60px; /* 적절한 높이 설정 */
+        }
+
+        .logo { width: 10%; } /* 로고 영역 너비 조정 */
+
+        .cta-area { 
+            display: flex; 
+            align-items: center; 
+            gap: 20px; 
+        }
+        
+        .search-box {
+            position: relative;
+            background-color: #f5f5f5; 
+            border-radius: 20px;
+            padding: 8px 15px;
+            width: 120px; 
+            display: flex;
+            align-items: center;
+        }
+        
+        .search-box input {
+            border: none;
+            background: none;
+            width: 100%;
+            font-size: 14px;
+            outline: none;
+            color: #333;
+            margin-left: 5px;
+        }
+        
+        .search-box .search-icon {
+            font-size: 16px;
+            color: #888;
+        }
+        
+        .cta-icons button {
+            border: none;
+            background: none;
+            padding: 0; 
+            cursor: pointer;
+            font-size: 20px; 
+            color: #333; 
+            line-height: 1; 
+            display: inline-block;
+        }
+        
+        .cta-icons {
+            display: flex;
+            gap: 15px;
+            cursor: pointer;
+        }
+        .cta-icons a { color: #333; } 
+
+
+        /* ⭐⭐ 메인 내비게이션 스타일 유지 ⭐⭐ */
+        .main-nav { 
+             flex-grow: 1; 
+             margin: 0 60px 0 20px; /* 오른쪽 간격을 60px로 확대 */
+        }
+        .main-nav ul { 
+            list-style: none; 
+            padding: 0; 
+            margin: 0; 
+            display: flex; 
+            gap: 15px; /* 메뉴 항목 텍스트 간격 15px로 축소 */
+            justify-content: flex-start; /* 항목을 왼쪽부터 15px 간격으로 정렬 */
+        }
+        .main-nav ul li a { 
+            font-size: 13px;
+            font-weight: 500; 
+            color: #333;
+            padding: 0;
+            white-space: nowrap;
+        }
+        .main-nav ul li a:hover { color: #007bff; }
+
+
+        /* II. 제품 핵심 정보 및 구매 옵션 스타일 */
+        .product-hero { 
+            background-color: #fff; 
+            display: flex; 
+            padding: 50px 0 20px 0; 
+            gap: 40px; 
+            align-items: flex-start; 
+        }
+        
+        /* 1. 이미지 영역 (상대적으로 더 넓게 사용) */
+        .product-image-area { 
+            /* ⭐️ 재조정: flex 비율을 1.5에서 1.8로 늘려 이미지 영역을 더욱 넓게 확보 */
+            flex: 1.8;
+            text-align: center; 
+        } 
+        
+        /* 2. 옵션 박스 (너비 50% 고정) */
+        .purchase-options { 
+            /* ⭐️ 핵심 변경: flex 속성을 'none'으로 설정하여 너비(width)가 우선 적용되도록 함 */
+            flex: none; 
+            /* ⭐️ 핵심 변경: 너비를 50%로 설정 (컨테이너인 .product-hero의 약 50%를 차지) */
+            width: 50%;
+            /* 너무 길어지지 않도록 최대 너비 500px 설정 */
+            max-width: 500px;
+            padding: 15px 20px; 
+            background-color: #fff; 
+            border-radius: 8px; 
+            border: 1px solid #eee; 
+        }
+        
+        .product-image-area img { max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        
+        .product-name h1 { 
+            font-size: 28px; 
+            margin-top: 0; 
+            margin-bottom: 5px; 
+        }
+        .product-name p { 
+            color: #666; 
+            margin-bottom: 10px; 
+            font-size: 15px !important; 
+        }
+        
+        /* '백화점' 텍스트 (첫 번째 p 태그) 색상을 파란색으로 변경 */
+        .product-name p:first-child { 
+            color: #007bff !important; 
+            font-weight: 700; 
+        }
+
+
+        .option-group { margin-bottom: 15px; } 
+        .option-group label { 
+            display: block; 
+            font-weight: bold; 
+            margin-bottom: 8px; 
+            font-size: 16px; 
+            color: #333; 
+        }
+        .option-group select { 
+            width: 100%; 
+            padding: 10px; 
+            font-size: 16px; 
+            border: 1px solid #ccc; 
+            border-radius: 6px; 
+            appearance: none; 
+            background-color: #f8f8f8; 
+        }
+        
+        .price-info { 
+            font-size: 24px; 
+            font-weight: bold; 
+            color: #003366; 
+            margin: 20px 0; 
+        }
+
+        .price-info p {
+            margin: 5px 0 !important; 
+        }
+        .price-info p:nth-child(1) {
+            font-size: 20px !important; 
+        }
+        .price-info p:nth-child(2) {
+            font-size: 16px !important; 
+            color: #d90000;
+        }
+        .price-info p:nth-child(3) {
+            font-size: 14px !important; 
+            color: #555;
+        }
+        
+        /* ⭐️⭐️ 수정된 CTA 버튼 스타일 (1:1 비율, 장바구니 텍스트/구매하기 텍스트) ⭐️⭐️ */
+        .cta-buttons {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 20px 0;
+            padding: 10px 0; 
+            border-top: none;
+            gap: 10px; /* 버튼 사이 간격 추가 */
+        }
+
+        /* 공통 버튼 스타일 */
+        .cta-buttons button { 
+            width: 50%; /* 1:1 비율 */
+            padding: 12px 10px; /* 패딩 조정 */
+            font-size: 16px; 
+            cursor: pointer;
+            border: none;
+            box-sizing: border-box;
+            font-weight: bold;
+            display: flex; /* 아이콘과 텍스트 중앙 정렬용 */
+            align-items: center;
+            justify-content: center;
+            border-radius: 25px; /* 동그란 느낌을 살린 타원형 */
+            
+        }
+
+        /* 1. 장바구니 버튼 (텍스트 유지, 1:1 너비) */
+        .cta-buttons .cart { 
+            width: 50%;
+            background-color: #eee; 
+            color: #333; 
+            /* 아이콘과 텍스트 간격 */
+        }
+        .cta-buttons .cart span {
+            margin-right: 5px;
+            font-size: 18px; /* 아이콘 크기 */
+            line-height: 1;
+        }
+
+        
+        /* 2. 구매하기 버튼 (텍스트 '구매하기', 1:1 너비) */
+        .cta-buttons .buy-now { 
+            width: 50%;
+            background-color: #007bff; 
+            color: white; 
+            margin-right: 0; /* flex-grow를 사용하여 gap을 줬으므로 margin 제거 */
+        }
+        /* ⭐️⭐️ 수정된 CTA 버튼 스타일 종료 ⭐️⭐️ */
+
+
+        .delivery-info { 
+            margin-top: 15px; 
+            font-size: 16px; 
+            padding: 8px 0; 
+            border-top: 1px solid #ddd;
+        }
+        .delivery-item {
+            font-size: 16px; 
+            font-weight: normal; 
+            width: 100%; 
+            margin-bottom: 6px; 
+        }
+        .delivery-item:nth-child(3) {
+            margin-top: 5px; 
+            font-size: 16px; 
+        }
+        .delivery-item span {
+            color: #007bff; 
+            margin-right: 8px; 
+            font-size: 18px; 
+        }
+        .delivery-item:nth-child(3) span {
+            color: #007bff; 
+        }
+        /* II. 제품 핵심 정보 및 구매 옵션 스타일 종료 */
+
+
+        /* III. 상세 페이지 스타일 (변동 없음) */
+        .detail-section { padding: 80px 0; text-align: center; }
+        .detail-section h2 { 
+            font-size: 36px; 
+            margin-bottom: 80px; 
+            color: #007bff; 
+        }
+        .feature-box { display: flex; align-items: center; margin-bottom: 60px; text-align: left; }
+        .feature-box:nth-child(even) { flex-direction: row-reverse; } 
+        .feature-box .text-content { flex: 1; padding: 0 40px; }
+        .feature-box .image-mockup { flex: 1; text-align: center; }
+        .feature-box .image-mockup img { max-width: 100%; height: auto; border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+        .feature-box h3 { font-size: 28px; color: #333; margin-top: 0; }
+        .feature-box p { font-size: 18px; line-height: 1.6; color: #555; }
+
+        /* V. 상세 스펙 테이블 스타일 (변동 없음) */
+        .spec-table {
+            width: 100%;
+            max-width: 1000px; 
+            margin: 0 auto;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        .spec-table th, .spec-table td {
+            padding: 15px;
+            border: 1px solid #eee;
+            vertical-align: top;
+        }
+        .spec-table thead th {
+            background-color: #003366; 
+            color: white;
+            font-size: 16px;
+            text-align: center;
+        }
+        .spec-table tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .spec-table tbody td:first-child {
+            font-weight: bold;
+            color: #003366; 
+            width: 15%; 
+            text-align: center;
+            vertical-align: middle;
+        }
+        .spec-table tbody td:last-child {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.4;
+        }
+
+        /* 기타 섹션 스타일 (배송 정책 포함) */
+        .shipping-policy h4 {
+            font-size: 18px;
+            color: #007bff;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        /* ⭐⭐ 배송 정책 항목 (h4)의 윗 간격을 40px로 더욱 넓게 설정 ⭐⭐ */
+        .shipping-policy h4 + p { 
+             margin-top: 15px; /* 항목 시작 전 간격 확보 */
+        }
+        .shipping-policy h4:not(:first-child) {
+            margin-top: 40px !important; /* 2번째 항목부터 윗 간격을 40px로 확대 */
+        }
+        
+        .shipping-policy p, .shipping-policy ul {
+            font-size: 15px;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .shipping-policy ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+         /* VI. 푸터 스타일: 너비 1200px, 중앙 정렬 */
+       footer { 
+    width: 1200px; 
+    margin: 0 auto; 
+    background-color: transparent; 
+    color: #666; 
+    padding: 20px 0; 
+    padding-left: 20px; 
+    text-align: left; 
+    font-size: 13px; 
+    }
+
+/* 저작권 */
+.footer-copy {
+    font-size: 13px;
+    color: #888;
+    margin: 0;             /* 기본 margin 제거 */
+}
+
+/* 회색 라인 */
+.footer-divider {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 0 0 25px 0;
+    width: 100%;
+}
+
+/* 메뉴 리스트 */
+.footer-bottom-menu {
+    display: flex;
+    justify-content: left;
+    flex-wrap: wrap;
+    gap: 50px;             /* 메뉴 간 간격 */
+    padding-left:0; 
+}
+
+.footer-bottom-menu a {
+    font-size: 13px; /* 🔥 텍스트 사이즈 작게 */
+    color: #777;
+    text-decoration: none;
+    white-space: nowrap;  /* 줄바꿈 방지 */
+}
+
+.footer-bottom-menu a:hover {
+    color: #000;
+}
+
+        /* --- Swatches styling --- */
+        .color-swatch-container {
+            display: flex;
+            gap: 12px;
+            margin-top: 8px;
+        }
+        .color-swatch {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            border: 2px solid #fff;
+            box-shadow: 0 0 0 1px #ddd;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .color-swatch:hover {
+            transform: scale(1.1);
+        }
+        .color-swatch.active {
+            box-shadow: 0 0 0 2px #007bff;
+            transform: scale(1.05);
+        }
+
+        /* --- Main image transition --- */
+        .product-image-area img {
+            transition: filter 0.5s ease, transform 0.3s ease;
+        }
+        .product-image-area img:hover {
+            transform: scale(1.02);
+        }
+        .silver-filter {
+            filter: contrast(0.95) brightness(1.05) saturate(0.3) sepia(0.05);
+        }
+
+        /* --- Toast Notification Styling --- */
+        #toast {
+            visibility: hidden;
+            min-width: 320px;
+            background-color: rgba(20, 20, 20, 0.95);
+            color: #fff;
+            text-align: left;
+            border-radius: 8px;
+            padding: 16px;
+            position: fixed;
+            z-index: 2000;
+            right: 30px;
+            bottom: 30px;
+            font-size: 14px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.3s, transform 0.3s, bottom 0.3s, visibility 0.3s;
+            border-left: 4px solid #007bff;
+        }
+        #toast.show {
+            visibility: visible;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Feature Box Hover --- */
+        .feature-box {
+            transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+            border-radius: 12px;
+            padding: 15px;
+        }
+        .feature-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+            background-color: rgba(248, 249, 250, 0.6);
+        }
+        .feature-box img {
+            transition: transform 0.4s ease;
+        }
+        .feature-box:hover img {
+            transform: scale(1.03);
+        }
+
+        /* --- CTA Buttons Hover & Focus --- */
+        .cta-buttons button {
+            transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+        }
+        .cta-buttons button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .cta-buttons button:active {
+            transform: translateY(0);
+        }
+
+        /* --- Thumbnail Gallery --- */
+        .thumbnail-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .thumb-img {
+            width: 60px;
+            height: 40px;
+            object-fit: cover;
+            border-radius: 4px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: border-color 0.2s, transform 0.2s;
+        }
+        .thumb-img:hover {
+            transform: translateY(-2px);
+        }
+        .thumb-img.active {
+            border-color: #007bff;
+        }
+
+        /* --- Related Products Category Filter --- */
+        .filter-btn-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .filter-btn {
+            background-color: #f5f5f5;
+            color: #333;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.25s, color 0.25s, transform 0.15s;
+        }
+        .filter-btn:hover {
+            background-color: #e5e5e5;
+            transform: translateY(-1px);
+        }
+        .filter-btn.active {
+            background-color: #007bff;
+            color: #fff;
+        }
+        .related-card {
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+        .related-card.hidden {
+            display: none !important;
+            opacity: 0;
+            transform: scale(0.95);
+        }
+
+        /* --- Accordion FAQ Section --- */
+        .faq-section {
+            padding: 60px 0;
+            background-color: #fdfdfd;
+            border-top: 1px solid #f0f0f0;
+        }
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: left;
+            padding: 0 20px;
+        }
+        .faq-accordion {
+            border-bottom: 1px solid #eaeaea;
+            padding: 15px 0;
+        }
+        .faq-question {
+            font-size: 18px;
+            font-weight: 700;
+            color: #003366;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+        }
+        .faq-question::after {
+            content: '＋';
+            font-size: 20px;
+            color: #007bff;
+            transition: transform 0.3s;
+        }
+        .faq-accordion.open .faq-question::after {
+            content: '－';
+            transform: rotate(180deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+            font-size: 15px;
+            color: #555;
+            line-height: 1.6;
+        }
+        .faq-accordion.open .faq-answer {
+            max-height: 200px;
+            padding-top: 12px;
+        }
+
+    </style>
+
+
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="top-utility-nav">
+                <a href="#">고객지원</a>
+                <a href="#">비즈니스</a>
+                <a href="#">사업자몰</a>
+                <a href="#">삼성스토어</a>
+                <a href="#">지속가능경영</a>
+            </div>
+
+            <div class="main-header-flex"> 
+                <div class="logo">
+                    <h1 style="font-size: 24px; font-weight: 800; color: #000; margin: 0; line-height: 1;">SAMSUNG</h1>
+                </div>
+
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#">기획전</a></li>
+                        <li><a href="#">모바일</a></li>
+                        <li><a href="#">TV/영상.음향</a></li>
+                        <li><a href="#">주방가전</a></li>
+                        <li><a href="#">리빙가전</a></li>
+                        <li><a href="#">PC/주변기기</a></li>
+                        <li><a href="#">하만</a></li>
+                        <li><a href="#">웨어러블</a></li>
+                        <li><a href="#">소모품/액세서리</a></li>
+                        <li><a href="#">AI 구독클럽</a></li>
+                    </ul>
+                </nav>
+
+                <div class="cta-area">
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" placeholder="갤럭시 Z 플립">
+                    </div>
+                    <div class="cta-icons">
+                        <button aria-label="장바구니">🛒</button>
+                        <button aria-label="마이페이지">👤</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <section class="product-hero container">
+        <div class="product-image-area">
+            <div class="main-image-container" style="position: relative; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                <img id="main-product-image" src="Smart TV_Detail_Main.png" alt="혁신적인 AI 스마트 TV 메인 이미지">
+            </div>
+            <div class="thumbnail-gallery">
+                <img class="thumb-img active" src="Smart TV_Detail_Main.png" data-target="Smart TV_Detail_Main.png" alt="메인 뷰">
+                <img class="thumb-img" src="Smart TV_Detail_MiniNewsroom.png" data-target="Smart TV_Detail_MiniNewsroom.png" alt="미니 뉴스룸">
+                <img class="thumb-img" src="Smart TV_Detail_FoodCurator.png" data-target="Smart TV_Detail_FoodCurator.png" alt="푸드 큐레이터">
+                <img class="thumb-img" src="Smart TV_Detail_MoodCurator.png" data-target="Smart TV_Detail_MoodCurator.png" alt="무드 큐레이터">
+                <img class="thumb-img" src="Smart TV_Detail_MessageBoard.png" data-target="Smart TV_Detail_MessageBoard.png" alt="패밀리 메시지 보드">
+            </div>
+        </div>
+        <div class="purchase-options">
+            <div class="product-name">
+                <p style="font-size: 15px; margin-bottom: 5px; color: #007bff; font-weight: 700;">백화점</p> 
+                <h1>2025 Neo Q.Vita QV75A (189cm)</h1>
+                <p style="color: #999;">QV75AI2025</p><br>
+            </div>
+            
+            <div class="option-group">
+                <label for="size-select">사이즈</label>
+                <select id="size-select">
+                    <option value="65">65inch (₩ 3,500,000)</option>
+                    <option value="75" selected>75inch (₩ 4,800,000)</option>
+                    <option value="85">85inch (₩ 6,500,000)</option>
+                </select>
+            </div>
+            
+            <div class="option-group">
+                <label>색상: <span id="color-name-display" style="font-weight: 500; color: #555;">미드나잇 블랙</span></label>
+                <div class="color-swatch-container">
+                    <div class="color-swatch active" data-color="black" data-name="미드나잇 블랙" style="background-color: #1a1a1a;" title="미드나잇 블랙"></div>
+                    <div class="color-swatch" data-color="silver" data-name="플래티넘 실버" style="background-color: #e2e8f0;" title="플래티넘 실버"></div>
+                </div>
+            </div>
+
+            <div class="price-info">
+                <p>
+                    최종 혜택 적용 예상가 ₩ 4,490,000원
+                </p>
+                
+                <p>
+                    삼성카드 결제 할인 예상가 ₩ 4,245,700원
+                </p>
+                
+                <p>
+                    삼성카드 36개월 무이자 할부 월 ₩ 117,936원~
+                </p>
+            </div>
+            <div class="cta-buttons">
+            <button class="cart"><span></span> 장바구니</button>
+            <button class="buy-now">구매하기</button>
+            </div>
+
+            <div class="delivery-info">
+                <div class="delivery-item"><span>🚚</span> 무료 배송/설치</div>
+                <div class="delivery-item"><span>💳</span> 최대 12개월 무이자 할부</div>
+                <div class="delivery-item"><span>🎁</span> [선착순 한정] 100만원 상당 프리미엄 Dolby 사운드바 무료 증정</div> 
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <div class="detail-section container">
+            <hr style="border: 0; border-top: 1px solid #eee; margin: 0 auto 50px auto; width: 80%;"> 
+
+            <h2>하루의 모든 순간을 함께하는 생활 비서, Q.Vita</h2>
+            
+            <section class="feature-box">
+                <div class="text-content">
+                    <span style="color: #007bff; font-weight: 700; font-size: 20px;">Q.Vita Morning</span>
+                    <h3>Mini Newsroom<br>
+					아침을 여는 데일리 뉴스</h3>
+                    <p>오늘의 일정·날씨·할 일을 30초 안에 정리해주는 아침 비서!<br>
+					세상과 연결되는 아침 비서를 통해 하루를 스마트하게 시작해보세요.</p>
+                </div>
+                <div class="image-mockup">
+                    
+                 <img src="Smart TV_Detail_MiniNewsroom.png" alt="Q.Vita Daily News Feature">
+
+                </div>
+            </section>
+            
+            <section class="feature-box">
+                <div class="text-content">
+                    <span style="color: #007bff; font-weight: 700; font-size: 20px;">Q.Vita Chef</span>
+                    <h3>Food Curator<br>
+					냉장고 속 재료로 뚝딱 레시피 추천</h3>
+                    <p>주방 가전과 연동해 남은 식재료를 실시간으로 스캔하는 주방 비서!<br>
+					오늘의 재료를 활용한 맞춤형 레시피와 단계별 조리 가이드를 통해<br>
+					요리의 즐거움을 더해보세요.</p>
+                </div>
+                <div class="image-mockup">
+                    
+                  <img src="Smart TV_Detail_FoodCurator.png" alt="Food Curator Feature">
+
+                </div>
+            </section>
+
+            <section class="feature-box">
+                <div class="text-content">
+                    <span style="color: #007bff; font-weight: 700; font-size: 20px;">Q.Vita Harmony</span>
+                    <h3>Mood Curator<br>
+					개인별 무드에 맞춘 힐링 공간</h3>
+                    <p>그날의 기분을 읽어주는 힐링 비서!<br>
+					컨디션과 취향에 맞춘 힐링 콘텐츠로 편안한 쉼을 느껴보세요.</p>
+                </div>
+                <div class="image-mockup">
+                    
+             <img src="Smart TV_Detail_MoodCurator.png" alt="Mood Curator Feature">
+
+                </div>
+            </section>
+
+            <section class="feature-box">
+                <div class="text-content">
+                    <span style="color: #007bff; font-weight: 700; font-size: 20px;">Q.Vita Family</span>
+                    <h3>Message Board<br>
+					마음을 전하는 소통 창구</h3>
+                    <p>가족의 메시지를 대신 전해주는 패밀리 비서!<br>
+					스마트폰과 연동된 메시지 보드를 통해 소통의 공간을 경험해보세요.</p>
+                </div>
+                <div class="image-mockup">
+                    
+                <img src="Smart TV_Detail_MessageBoard.png" alt="Message Board Feature">
+
+                </div>
+            </section>
+        </div>
+        
+        <section class="container" style="text-align: center; padding: 50px 0;">
+            
+            <h3 style="color: #003366; margin-bottom: 40px; font-size: 28px; font-weight: 800;">🗝️ 2025 Neo Q.Vita QV75A (189cm) 상세 스펙</h3>
+            
+            <table class="spec-table">
+                <thead>
+                    <tr>
+                        <th>구분</th>
+                        <th>모델</th>
+                        <th>특징</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>디스플레이</td>
+                        <td>75인치 Neo QLED (4K UHD)</td>
+                        <td>퀀텀 Mini LED 기술로 최고 수준의 명암비와 생생한 색상 구현.</td>
+                    </tr>
+                    <tr>
+                        <td>프로세서</td>
+                        <td>NQ4 AI Gen2 프로세서</td>
+                        <td>딥러닝 기반의 AI 화질/사운드 최적화. 4K 업스케일링 및 AI 장르 맞춤 화면 지원.</td>
+                    </tr>
+                    <tr>
+                        <td>HDR</td>
+                        <td>Neo 퀀텀 HDR+</td>
+                        <td>장면별 최적화된 밝기와 명암비를 구현하여 디테일이 살아있는 영상미 제공.</td>
+                    </tr>
+                    <tr>
+                        <td>오디오</td>
+                        <td>4.2.2ch / Dolby Atmos</td>
+                        <td>OTS(Object Tracking Sound) Pro기술로 움직임에 따른 입체 사운드 구현.</td>
+                    </tr>
+                    <tr>
+                        <td>연결/호환</td>
+                        <td>Wi-Fi 5, HDMI 2.1</td>
+                        <td>최신 콘솔 게임에 최적화된 고주사율 및 저지연 기능 완벽 지원.</td>
+                    </tr>
+                    <tr>
+                        <td>게임 특화</td>
+                        <td>FreeSync, ALLM, 게임 바</td>
+                        <td>끊김 없는 화면과 낮은 인풋랙으로 압도적인 게이밍 환경 제공.</td>
+                    </tr>
+                    <tr>
+                        <td>디자인</td>
+                        <td>인피니티 엣지 디자인 (4mm 베젤)</td>
+                        <td>화면 몰입도를 극대화하는 초슬림 프리미엄 베젤.</td>
+                    </tr>
+                    <tr>
+                        <td>운영체제</td>
+                        <td>타이젠 (Tizen OS)</td>
+                        <td>AI 특화 기능(뉴스룸, 푸드 큐레이터 등)을 제공하는 빠르고 직관적인 플랫폼.</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+        </section>
+    </main>
+    
+    <section class="container" style="padding: 40px 0; background-color: #fff; text-align: center;">
+        <h3 style="color: #003366; margin-bottom: 40px; font-size: 28px; font-weight: 800;">💰 결제 및 카드 혜택</h3>
+        
+        <div style="max-width: 800px; margin: 0 auto; padding: 20px; border: 1px solid #f0f0f0; border-radius: 8px; text-align: left; background-color: #fff;">
+            
+            <h4 style="font-size: 18px; color: #003366; margin-top: 0; margin-bottom: 15px; border-bottom: 2px solid #eee; padding-bottom: 5px;">⭐ 삼성카드 7% 결제일 할인</h4>
+            
+            <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #333;">
+                <li style="margin-bottom: 8px;">7% 결제일할인은 삼성개인신용카드 회원에게만 제공됩니다.</li>
+                <li style="margin-bottom: 8px;">할인 혜택은 최종 결제금액이 50만원 이상인 경우에 한해 적용됩니다.</li>
+                <li style="margin-bottom: 8px;">인당 월 최대 누적 100만원 한도로 제공되며, 여러 채널 결제 건을 합산합니다.</li>
+                <li style="margin-bottom: 8px;">할인 쿠폰 및 포인트 사용을 제외한 최종 결제금액을 기준으로 합니다.</li>
+                <li style="margin-bottom: 8px;">일부 제휴 카드(예: 삼성 모바일 플러스카드) 외 다른 카드 혜택과 중복 적용되지 않습니다.</li>
+                <li style="margin-bottom: 8px;">법인/체크/선불/기프트카드는 본 결제일할인 혜택에서 제외됩니다.</li>
+                <li style="margin-bottom: 8px;">결제 취소 시 할인 한도 복원에는 매출 취소 전표 접수까지 시차가 발생할 수 있습니다.</li>
+            </ul>
+            
+            <h4 style="font-size: 18px; color: #003366; margin-top: 25px; margin-bottom: 15px; border-bottom: 2px solid #eee; padding-bottom: 5px;">🎁 추가 프로모션 혜택</h4>
+            
+            <ul style="list-style-type: none; padding: 0; font-size: 15px; color: #555;">
+                <li style="margin-bottom: 10px;">• 프리미엄 카드 이용 시 12/24개월 무이자 할부</li>
+                <li style="margin-bottom: 10px;">• 카드사 포인트 최대 10만 포인트 적립</li>
+                <li style="margin-bottom: 10px; color: #d90000;">• [선착순 한정] 100만원 상당 프리미엄 Dolby 사운드바 무료 증정</li>
+            </ul>
+        </div>
+    </section>
+
+    
+    <section class="container" style="padding: 40px 0; background-color: #fff; text-align: center;">
+        <h3 style="font-size: 28px; color: #003366; margin-bottom: 20px; font-weight: 800;">🚨 구매 시 유의사항</h3>
+        
+        <div style="max-width: 800px; margin: 0 auto; padding: 20px; border: 1px solid #f0f0f0; border-radius: 8px; background-color: #fff; text-align: left;">
+            <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #666;">
+                <li style="margin-bottom: 8px;">상품 금액은 선택 옵션에 따라 달라지며, 최종 결제 시 확인 가능합니다.</li>
+                <li style="margin-bottom: 8px;">설치 환경에 따라 벽걸이/스탠드 설치 비용이 추가될 수 있습니다.</li>
+                <li style="margin-bottom: 8px;">카드 혜택 및 무이자 할부는 카드사 정책에 따라 예고 없이 변경될 수 있습니다.</li>
+                <li style="margin-bottom: 8px;">증정품은 한정 수량으로, 재고 소진 시 별도 안내 없이 종료됩니다.</li>
+                <li style="margin-bottom: 8px;">본 페이지의 모든 사양은 최적의 상황 기준이며, 실제 환경에서는 달라질 수 있습니다.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="container" style="padding: 40px 0; background-color: #fff; text-align: center;">
+        <h3 style="font-size: 28px; color: #003366; margin-bottom: 20px; font-weight: 800;">🚚 배송 정책 안내</h3>
+        
+        <div class="shipping-policy" style="max-width: 800px; margin: 0 auto; padding: 20px; border: 1px solid #f0f0f0; border-radius: 8px; background-color: #fff; text-align: left;">
+            
+            <h4>1. 배송 지역 및 비용</h4>
+            <p>전 상품 무료배송이 원칙입니다.</p>
+            <ul>
+                <li>도서 산간지역은 배송이 제한되거나 별도 배송비가 발생할 수 있습니다.</li>
+                <li>설치 상품의 경우 설치 환경(벽면 재질, 출입문/설치 공간 사이즈 등)에 따라 추가 설치비가 발생할 수 있습니다.</li>
+            </ul>
+
+            <h4>2. 배송 기간</h4>
+            <p>주문/결제 후 평균 3일 이내 배송됩니다 (일요일, 공휴일 제외).</p>
+            <ul>
+                <li>도서/산간지역은 배송일이 추가 소요될 수 있습니다.</li>
+                <li>상품 보유 현황, 고객과의 통화 불가, 주소 불명확 등의 사유로 배송이 지연되거나 주문이 취소될 수 있습니다.</li>
+                </ul>
+
+            <h4>3. 배송 방법 및 설치 유의사항</h4>
+            <p>배송 당일 오전에 SMS로 배송 예정 문자를 발송하며, 도착 전 배달 설치 기사가 직접 연락 드립니다. <br>고가 프리미엄 상품은 고객님께 직접 전달을 원칙으로 하며, 임의 장소 배송은 불가합니다.</p>
+            <p>[필수 확인 사항 - 미설치 단순 수령 불가]</p>
+            <ul>
+                <li>설치 필수 품목: 138cm 이상 TV, 7kg 이상 세탁기, 건조기, 에어드레서 등은 설치 전문가의 설치 및 시운전이 필수입니다.</li>
+                <li>고객 사정으로 미설치 시 배송 보류 또는 반품될 수 있습니다.</li>
+                <li>당사 정책에 따라 택배사 배송(배송방법 상이)으로 진행되는 일부 상품도 있습니다.</li>
+            </ul>
+
+            <h4>4. AI 올인원 2.0 요금제 관련 배송</h4>
+            <p>AI 올인원 2.0 요금제 가입 제품은 대면 배송 및 설치가 원칙입니다. PC/태블릿 제품의 경우, 매장 방문 가입 후에도 반드시 배송을 통해 제품을 수령해야 하며, 기사가 고객 동의 후 박스를 개봉하여 설치가 완료될 때 수령이 인정됩니다.</p>
+            
+            <h4>5. 배송 추적</h4>
+            <p>'마이 삼성' → '주문/배송조회' → '주문정보'에서 배송 상태 및 배달 설치 기사 전화번호 조회가 가능합니다.</p>
+
+        </div>
+    </section>
+
+    <section class="container" style="padding: 60px 0; background-color: #fff; text-align: center;">
+        <h3 style="font-size: 28px; color: #003366; margin-bottom: 40px; font-weight: 800;">🌟 함께 보면 좋은 추천 제품</h3>
+        
+        <div class="filter-btn-container">
+            <button class="filter-btn active" data-filter="all">전체 보기</button>
+            <button class="filter-btn" data-filter="premium">프리미엄 QLED/OLED</button>
+            <button class="filter-btn" data-filter="lifestyle">라이프스타일 디자인</button>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; gap: 15px;">
+            
+            <div class="related-card" data-category="premium" style="flex: 1; min-width: 0; background-color: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                <h4 style="font-size: 18px; color: #007bff; margin: 10px 0 5px;">QLED 8K (85인치)</h4>
+                <p style="font-size: 14px; color: #555; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">압도적인 초고화질</p>
+                <p style="font-size: 16px; color: #d90000; font-weight: 700; margin-bottom: 15px; white-space: nowrap;">₩ 8,900,000</p>
+                <button style="width: 100%; padding: 8px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">자세히 보기</button>
+            </div>
+            
+            <div class="related-card" data-category="premium" style="flex: 1; min-width: 0; background-color: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                <h4 style="font-size: 18px; color: #007bff; margin: 10px 0 5px;">S95B OLED (77인치)</h4>
+                <p style="font-size: 14px; color: #555; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">완벽한 블랙 표현</p>
+                <p style="font-size: 16px; color: #d90000; font-weight: 700; margin-bottom: 15px; white-space: nowrap;">₩ 5,500,000</p>
+                <button style="width: 100%; padding: 8px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">자세히 보기</button>
+            </div>
+            
+            <div class="related-card" data-category="lifestyle" style="flex: 1; min-width: 0; background-color: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                <h4 style="font-size: 18px; color: #007bff; margin: 10px 0 5px;">The Frame (65인치)</h4>
+                <p style="font-size: 14px; color: #555; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">예술을 담은 디자인</p>
+                <p style="font-size: 16px; color: #d90000; font-weight: 700; margin-bottom: 15px; white-space: nowrap;">₩ 2,900,000</p>
+                <button style="width: 100%; padding: 8px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">자세히 보기</button>
+            </div>
+
+            <div class="related-card" data-category="budget" style="flex: 1; min-width: 0; background-color: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                <h4 style="font-size: 18px; color: #007bff; margin: 10px 0 5px;">Crystal UHD (55인치)</h4>
+                <p style="font-size: 14px; color: #555; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">합리적인 4K 입문</p>
+                <p style="font-size: 16px; color: #d90000; font-weight: 700; margin-bottom: 15px; white-space: nowrap;">₩ 1,200,000</p>
+                <button style="width: 100%; padding: 8px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">자세히 보기</button>
+            </div>
+            
+            <div class="related-card" data-category="lifestyle" style="flex: 1; min-width: 0; background-color: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                <h4 style="font-size: 18px; color: #007bff; margin: 10px 0 5px;">The Serif (55인치)</h4>
+                <p style="font-size: 14px; color: #555; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">가구를 닮은 디자인</p>
+                <p style="font-size: 16px; color: #d90000; font-weight: 700; margin-bottom: 15px; white-space: nowrap;">₩ 1,700,000</p>
+                <button style="width: 100%; padding: 8px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">자세히 보기</button>
+            </div>
+            
+        </div><br><br>
+    </section>
+
+    <!-- FAQ 자주 묻는 질문 아코디언 섹션 -->
+    <section class="faq-section">
+        <div class="faq-container container">
+            <h3 style="font-size: 28px; color: #003366; margin-bottom: 40px; font-weight: 800; text-align: center;">💡 자주 묻는 질문 (FAQ)</h3>
+            
+            <div class="faq-accordion">
+                <div class="faq-question">AI 데일리 브리핑 기능은 어떻게 작동하나요?</div>
+                <div class="faq-answer">
+                    Q.Vita 미니 뉴스룸은 사용자의 캘린더, 스마트홈 기기 상태, 실시간 날씨 데이터 등을 연동합니다. NQ4 AI 프로세서가 분석하여 매일 아침 기상 시간에 맞춰 딱 30초 분량의 핵심 일과 브리핑 화면을 스마트하게 띄워줍니다.
+                </div>
+            </div>
+            
+            <div class="faq-accordion">
+                <div class="faq-question">푸드 큐레이터 기능은 다른 브랜드 냉장고와도 연동되나요?</div>
+                <div class="faq-answer">
+                    네, 가능합니다! Q.Vita 푸드 큐레이터는 스마트싱스(SmartThings) 연동을 통해 개방형 연결 표준을 지원하는 타사 스마트 냉장고의 식재료 데이터도 스캔 및 동기화할 수 있으며, 모바일 앱을 통한 바코드 인식 기능도 함께 지원합니다.
+                </div>
+            </div>
+            
+            <div class="faq-accordion">
+                <div class="faq-question">무료 배송 및 기본 설치 혜택의 범위가 어떻게 되나요?</div>
+                <div class="faq-answer">
+                    삼성 프리미엄 TV 무료 배송 서비스에는 전문 설치 기사의 방문, 스탠드 조립 또는 벽걸이 기본 거치대 설치, 전원 연결 및 기본 기능 작동 여부 점검이 모두 포함되어 있습니다. 단, 벽면 보강 작업 등 특수 환경에 따라 추가 자재비가 발생할 수 있습니다.
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <footer>
+        <div class="container">
+            <p>Copyright © 1995-2025 Samsung. All Rights Reserved.</p><br>
+      <hr class="footer-divider">
+
+        <!-- 아래 Privacy / Legal 메뉴 -->
+        <div class="footer-bottom-menu">
+            <a href="#">Privacy</a>
+            <a href="#">Do Not Sell Or Share My Personal Information</a>
+            <a href="#">Consumer Health Data Privacy Statement</a>
+            <a href="#">Legal</a>
+            <a href="#">Accessibility Help</a>
+            <a href="#">Sitemap</a>
+        </div>
+
+
+    </div>
+</footer>
+
+<!-- Toast Container -->
+<div id="toast">🛒 <span id="toast-text">장바구니에 상품이 담겼습니다</span></div>
+
+<!-- Interactions Script -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Elements
+        const sizeSelect = document.getElementById('size-select');
+        const colorSwatches = document.querySelectorAll('.color-swatch');
+        const colorNameDisplay = document.getElementById('color-name-display');
+        const productImage = document.querySelector('.product-image-area img');
+        
+        const totalPriceEl = document.querySelector('.price-info p:nth-child(1)');
+        const cardPriceEl = document.querySelector('.price-info p:nth-child(2)');
+        const installmentEl = document.querySelector('.price-info p:nth-child(3)');
+        
+        const cartBtn = document.querySelector('.cta-buttons .cart');
+        const buyNowBtn = document.querySelector('.cta-buttons .buy-now');
+        const toast = document.getElementById('toast');
+        const toastText = document.getElementById('toast-text');
+
+        // State variables
+        let currentSize = '75';
+        let currentColor = 'black';
+        let currentColorName = '미드나잇 블랙';
+
+        // Pricing Configuration in Korean Won (₩)
+        const prices = {
+            '65': { base: 3500000 },
+            '75': { base: 4800000 },
+            '85': { base: 6500000 }
+        };
+
+        // Formatter for KRW
+        const formatPrice = (num) => {
+            return '₩ ' + num.toLocaleString() + '원';
+        };
+
+        // Function to update prices on selection change
+        function updatePricesAndVisuals() {
+            const basePrice = prices[currentSize].base;
+            
+            // 최종 혜택 적용 예상가: Base * 0.9354166 (Promo Discount)
+            const totalPrice = Math.round(basePrice * 0.9354166);
+            // 삼성카드 결제 할인 예상가: Total * 0.94559 (Card Discount)
+            const cardPrice = Math.round(totalPrice * 0.94559);
+            // 36개월 무이자 할부: CardPrice / 36
+            const monthlyPayment = Math.floor(cardPrice / 36);
+
+            // Update UI with smooth fade
+            fadeUpdate(totalPriceEl, `최종 혜택 적용 예상가 ${formatPrice(totalPrice)}`);
+            fadeUpdate(cardPriceEl, `삼성카드 결제 할인 예상가 ${formatPrice(cardPrice)}`);
+            fadeUpdate(installmentEl, `삼성카드 36개월 무이자 할부 월 ${formatPrice(monthlyPayment)}~`);
+
+            // Update color display name
+            if (colorNameDisplay) {
+                colorNameDisplay.textContent = currentColorName;
+            }
+
+            // Update main product image visual state
+            if (productImage) {
+                if (currentColor === 'silver') {
+                    productImage.classList.add('silver-filter');
+                } else {
+                    productImage.classList.remove('silver-filter');
+                }
+            }
+        }
+
+        // Helper to animate text updates
+        function fadeUpdate(element, newText) {
+            element.style.transition = 'opacity 0.15s ease';
+            element.style.opacity = '0';
+            setTimeout(() => {
+                element.innerHTML = newText;
+                element.style.opacity = '1';
+            }, 150);
+        }
+
+        // Toast utility
+        let toastTimeout;
+        function showToast(message) {
+            toastText.textContent = message;
+            toast.classList.add('show');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        // Event Listeners
+        if (sizeSelect) {
+            sizeSelect.addEventListener('change', (e) => {
+                currentSize = e.target.value;
+                updatePricesAndVisuals();
+            });
+        }
+
+        colorSwatches.forEach(swatch => {
+            swatch.addEventListener('click', (e) => {
+                // Remove active class from all
+                colorSwatches.forEach(s => s.classList.remove('active'));
+                
+                // Add to clicked
+                swatch.classList.add('active');
+                
+                currentColor = swatch.getAttribute('data-color');
+                currentColorName = swatch.getAttribute('data-name');
+                
+                updatePricesAndVisuals();
+            });
+        });
+
+        if (cartBtn) {
+            cartBtn.addEventListener('click', () => {
+                showToast(`선택하신 ${currentSize}" Neo Q.Vita (${currentColorName}) 제품이 장바구니에 추가되었습니다.`);
+            });
+        }
+
+        if (buyNowBtn) {
+            buyNowBtn.addEventListener('click', () => {
+                const basePrice = prices[currentSize].base;
+                const totalPrice = Math.round(basePrice * 0.9354166);
+                const cardPrice = Math.round(totalPrice * 0.94559);
+                showToast(`${currentSize}" Neo Q.Vita 제품을 ${formatPrice(cardPrice)} 결제 페이지로 안내합니다...`);
+            });
+        }
+        
+        // Initial setup
+        updatePricesAndVisuals();
+
+        // --- Thumbnail Gallery Click Handler ---
+        const mainProductImage = document.getElementById('main-product-image');
+        const thumbImages = document.querySelectorAll('.thumb-img');
+        
+        thumbImages.forEach(thumb => {
+            thumb.addEventListener('click', () => {
+                // Remove active from all thumbs
+                thumbImages.forEach(t => t.style.borderColor = 'transparent');
+                
+                // Add active state to selected thumb
+                thumb.style.borderColor = '#007bff';
+                
+                // Set image with fade animation
+                if (mainProductImage) {
+                    mainProductImage.style.opacity = '0';
+                    setTimeout(() => {
+                        mainProductImage.src = thumb.getAttribute('data-target');
+                        mainProductImage.style.opacity = '1';
+                    }, 150);
+                }
+            });
+        });
+
+        // --- Related Products Category Filter Handler ---
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const relatedCards = document.querySelectorAll('.related-card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Set active class
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                relatedCards.forEach(card => {
+                    card.style.opacity = '0';
+                    setTimeout(() => {
+                        const category = card.getAttribute('data-category');
+                        if (filterValue === 'all' || category === filterValue) {
+                            card.classList.remove('hidden');
+                            card.style.opacity = '1';
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    }, 150);
+                });
+            });
+        });
+
+        // --- Collapsible Accordion FAQ Handler ---
+        const faqAccordions = document.querySelectorAll('.faq-accordion');
+
+        faqAccordions.forEach(acc => {
+            const question = acc.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isOpen = acc.classList.contains('open');
+                
+                // Close all FAQ items
+                faqAccordions.forEach(item => item.classList.remove('open'));
+                
+                // If it wasn't open, open it
+                if (!isOpen) {
+                    acc.classList.add('open');
+                }
+            });
+        });
+    });
+</script>
+</body>
+</html>
